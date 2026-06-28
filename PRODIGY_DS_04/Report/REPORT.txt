@@ -1,0 +1,27 @@
+REPORT:
+Abstract
+This project presents an end-to-end sentiment analysis pipeline for social media data (Twitter). By leveraging NLP techniques like TextBlob and VADER, we analyzed public opinion across various brands, identifying key satisfaction drivers and pain points.
+
+Methodology
+Data Acquisition: Loading social media datasets.
+Preprocessing: Handling noise, stopword removal, and lemmatization.
+EDA: Visualizing class distribution and entity frequency.
+Sentiment Modeling: Applying lexicon-based sentiment scoring.
+Visualization: Generating Word Clouds and interactive dashboards.
+Findings
+Negative sentiment is often linked to technical 'bugs' or 'server' issues.
+Positive sentiment correlates with 'new updates' and 'gameplay'.
+Conclusion
+Sentiment analysis provides actionable business intelligence for real-time brand management.
+
+INSIGHTS & RECOMMENDATIONS
+Key Insights
+Negative Dominance: A significant portion of social media conversation is negative, highlighting areas for brand improvement.
+Entity Specificity: Certain gaming brands (like Borderlands) show higher engagement levels but mixed sentiment.
+Common Complaints: Keywords like 'game', 'server', and 'fix' often appear in negative clusters.
+Positive Highlights: Appreciation for graphics and gameplay updates drives positive sentiment.
+Neutral Information: A large volume of tweets is purely informational or news-sharing.
+Business Recommendations
+Active Response: Brands should prioritize responding to 'Negative' clusters identified in the analysis.
+Feature Improvement: Address technical issues mentioned frequently in negative word clouds.
+Content Strategy: Replicate successful high-positive campaigns for future product launches.
